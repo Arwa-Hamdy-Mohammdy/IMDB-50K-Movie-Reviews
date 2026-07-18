@@ -222,8 +222,5 @@ Through this project I learned:
 
 ## 👩‍💻 Author
 
-**Arwa Abdelrahman**
+**Arwa Hamdy**
 
-Artificial Intelligence & Data Science Student
-
-GitHub: *(Add your GitHub profile here)*
